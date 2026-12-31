@@ -5,7 +5,8 @@
 موقع العرض الرسمي لواجهات **SIRYAN Commander 6.0.0 «نيكسوس»** — تطبيق أندرويد أصلي (Kotlin + Jetpack Compose) من منظومة سريان.
 
 - 🌐 الموقع: https://qbrahym02-cmyk.github.io/siryan-nexus/
-- ⬇️ التحميل المباشر (APK): https://github.com/qbrahym02-cmyk/siryan-release/releases/download/commander-v6.0.0/Siryan-Commander-6.0.0.apk
+- ⬇️ **أحدث نسخة (6.2.0 «جاهزية»)**: https://github.com/qbrahym02-cmyk/siryan-release/releases/download/commander-v6.2.0/Siryan-Commander-6.2.0.apk
+- 🗂️ إصدار 6.0.0 «نيكسوس» (لقطات المعرض): https://github.com/qbrahym02-cmyk/siryan-release/releases/download/commander-v6.0.0/Siryan-Commander-6.0.0.apk
 - 📦 صفحة الإصدار: https://github.com/qbrahym02-cmyk/siryan-release/releases/tag/commander-v6.0.0
 - 💻 كود التطبيق: https://github.com/qbrahym02-cmyk/siryan-release (قناة التحديث) — والمستودع الخاص `siryan-commander`
 - 🔄 قناة التحديث عن بُعد: مستودع `siryan-release` بوسم `commander-vX.Y.Z` — التطبيق والموقع يقرآنها معاً.
@@ -25,6 +26,12 @@
 | 9 | تسجيل الدخول | `shots/09-login.png` |
 
 كل اللقطات من جهاز أندرويد 14 حقيقي (720×1280، RTL) للتطبيق 6.0.0 أثناء العمل.
+
+## ما الجديد في 6.2.0 «جاهزية»
+
+- **بطاقة جاهزية النظام** في مركز القيادة: خدمة التحكم، الاستماع للإشعارات، النافذة العائمة، الاستثناء من تحسين البطارية — حالة حقيقية من النظام ولمسة تفتح صفحة الإعداد.
+- **فحص حيّ** عند كل عودة للتطبيق، وملخص «٢ من ٤ جاهز» يتحول إلى «التحكم الكامل بالهاتف يعمل» عند الاكتمال.
+- يرث 6.1.0: مركز تحكم بالسطوع والصوت والرنين، وحذف BYOK من المحرك، واستعادة وكيل الهاتف في المحادثة.
 
 ## ما الجديد في 6.0.0
 
